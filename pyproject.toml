@@ -1,0 +1,20 @@
+[project]
+name = "airbnb-analytics-platform-medallion-cloud-data-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gaurav Raj", email = "rajgauravlakhera@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-snowflake>=1.12.6",
+]
+
+[project.scripts]
+airbnb-analytics-platform-medallion-cloud-data-pipeline = "airbnb_analytics_platform_medallion_cloud_data_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
